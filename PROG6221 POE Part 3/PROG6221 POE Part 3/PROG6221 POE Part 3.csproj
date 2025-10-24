@@ -1,0 +1,21 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net6.0-windows</TargetFramework>
+    <RootNamespace>PROG6221_POE_Part_3</RootNamespace>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Remove="color-doodle-food-burger-pattern_1409-3918.jpg" />
+    <None Remove="istockphoto-1419288565-170667a.jpg" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="color-doodle-food-burger-pattern_1409-3918.jpg" />
+  </ItemGroup>
+
+</Project>

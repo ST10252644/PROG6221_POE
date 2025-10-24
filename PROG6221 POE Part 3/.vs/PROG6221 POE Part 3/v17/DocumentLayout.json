@@ -1,0 +1,112 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\source\\repos\\PROG6221 POE Part 3\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1DF3D43C-363C-4B85-A878-F44379D852D2}|PROG6221 POE Part 3\\PROG6221 POE Part 3.csproj|c:\\users\\user\\source\\repos\\prog6221 poe part 3\\prog6221 poe part 3\\originalrecipe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1DF3D43C-363C-4B85-A878-F44379D852D2}|PROG6221 POE Part 3\\PROG6221 POE Part 3.csproj|solutionrelative:prog6221 poe part 3\\originalrecipe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1DF3D43C-363C-4B85-A878-F44379D852D2}|PROG6221 POE Part 3\\PROG6221 POE Part 3.csproj|c:\\users\\user\\source\\repos\\prog6221 poe part 3\\prog6221 poe part 3\\recipe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1DF3D43C-363C-4B85-A878-F44379D852D2}|PROG6221 POE Part 3\\PROG6221 POE Part 3.csproj|solutionrelative:prog6221 poe part 3\\recipe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1DF3D43C-363C-4B85-A878-F44379D852D2}|PROG6221 POE Part 3\\PROG6221 POE Part 3.csproj|c:\\users\\user\\source\\repos\\prog6221 poe part 3\\prog6221 poe part 3\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1DF3D43C-363C-4B85-A878-F44379D852D2}|PROG6221 POE Part 3\\PROG6221 POE Part 3.csproj|solutionrelative:prog6221 poe part 3\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1DF3D43C-363C-4B85-A878-F44379D852D2}|PROG6221 POE Part 3\\PROG6221 POE Part 3.csproj|c:\\users\\user\\source\\repos\\prog6221 poe part 3\\prog6221 poe part 3\\recipemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1DF3D43C-363C-4B85-A878-F44379D852D2}|PROG6221 POE Part 3\\PROG6221 POE Part 3.csproj|solutionrelative:prog6221 poe part 3\\recipemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1DF3D43C-363C-4B85-A878-F44379D852D2}|PROG6221 POE Part 3\\PROG6221 POE Part 3.csproj|c:\\users\\user\\source\\repos\\prog6221 poe part 3\\prog6221 poe part 3\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{1DF3D43C-363C-4B85-A878-F44379D852D2}|PROG6221 POE Part 3\\PROG6221 POE Part 3.csproj|solutionrelative:prog6221 poe part 3\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 226,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\PROG6221 POE Part 3\\PROG6221 POE Part 3\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "PROG6221 POE Part 3\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\PROG6221 POE Part 3\\PROG6221 POE Part 3\\MainWindow.xaml",
+              "RelativeToolTip": "PROG6221 POE Part 3\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-06-27T20:01:45.189Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Recipe.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\PROG6221 POE Part 3\\PROG6221 POE Part 3\\Recipe.cs",
+              "RelativeDocumentMoniker": "PROG6221 POE Part 3\\Recipe.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\PROG6221 POE Part 3\\PROG6221 POE Part 3\\Recipe.cs",
+              "RelativeToolTip": "PROG6221 POE Part 3\\Recipe.cs",
+              "ViewState": "AQIAAAkAAAAAAAAAAAAAAAgAAAARAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-27T19:38:55.602Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Originalrecipe.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\PROG6221 POE Part 3\\PROG6221 POE Part 3\\Originalrecipe.cs",
+              "RelativeDocumentMoniker": "PROG6221 POE Part 3\\Originalrecipe.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\PROG6221 POE Part 3\\PROG6221 POE Part 3\\Originalrecipe.cs",
+              "RelativeToolTip": "PROG6221 POE Part 3\\Originalrecipe.cs",
+              "ViewState": "AQIAAAkAAAAAAAAAAAAAwBcAAAArAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-27T19:33:34.694Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\PROG6221 POE Part 3\\PROG6221 POE Part 3\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "PROG6221 POE Part 3\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\PROG6221 POE Part 3\\PROG6221 POE Part 3\\MainWindow.xaml.cs",
+              "RelativeToolTip": "PROG6221 POE Part 3\\MainWindow.xaml.cs",
+              "ViewState": "AQIAAMEAAAAAAAAAAAD4v9EAAAAWAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-25T17:35:16.391Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "RecipeManager.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\PROG6221 POE Part 3\\PROG6221 POE Part 3\\RecipeManager.cs",
+              "RelativeDocumentMoniker": "PROG6221 POE Part 3\\RecipeManager.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\PROG6221 POE Part 3\\PROG6221 POE Part 3\\RecipeManager.cs",
+              "RelativeToolTip": "PROG6221 POE Part 3\\RecipeManager.cs",
+              "ViewState": "AQIAAFQAAAAAAAAAAAAAADQAAABLAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-26T12:54:18.19Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
